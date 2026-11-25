@@ -70,7 +70,7 @@ Advanced Optical Materials (2026) - _accepted_
 Ahmet Kemal Demir, Luca Nessi, **Sachin Vaidya**, Marin Soljačić, Riccardo Comin\
 Nano Letters (2026)
 
-[26] [A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems](https://arxiv.org/abs/2603.21496)\
+[26] [A Framework for Closed-Loop Robotic Assembly, Alignment and Self-Recovery of Precision Optical Systems](https://ieeexplore.ieee.org/document/11777106)\
 Seou Choi\*, **Sachin Vaidya†\***, Caio Silva, Shiekh Zia Uddin, Sajib Biswas Shuvo, Shrish Choudhary, Marin Soljačić\
 The IEEE/RSJ International Conference on Intelligent Robots and Systems - IROS (2026) - [*MIT News*](https://news.mit.edu/2026/robotic-lab-runs-optics-experiments-on-demand-0917)
 
