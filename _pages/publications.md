@@ -62,9 +62,9 @@ arXiv:2503.11620 (2025)
 ## Journal Publications
 
 ### 2026
-[28] Transparency in a one-dimensional disordered stealthy-hyperuniform photonic medium\
+[28] [Transparency in a one-dimensional disordered stealthy-hyperuniform photonic medium](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.72047)\
 Kyle Linn, Jonas Karcher, **Sachin Vaidya**, Christina Jörg, Jaeuk Kim, Paul Steinhardt, Salvatore Torquato, and Mikael C. Rechtsman\
-Advanced Optical Materials (2026) - _accepted_
+Advanced Optical Materials (2026)
 
 [27] [Magnetic Exciton-Based On-Chip Optical Attenuators](https://pubs.acs.org/nalefd/article-abstract/doi/10.1021/acs.nanolett.6c04350/5468931/)\
 Ahmet Kemal Demir, Luca Nessi, **Sachin Vaidya**, Marin Soljačić, Riccardo Comin\
