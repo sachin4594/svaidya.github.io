@@ -9,6 +9,10 @@ author_profile: true
 {% endif %}
 
 ## Preprints
+[13] [Enhanced light extraction in roughened plastic scintillators](https://arxiv.org/abs/2611.35151)\
+William Michaels\*, Amelie Chan\*, **Sachin Vaidya†**, Simo Pajovic, Joshua Chen, Charles Roques-Carmes, Steven E. Kooi, Marin Soljačić\
+arXiv:2611.35151 (2026)
+
 [12] [Volumetric Nanophotonics for Enhanced Scintillation and Remote Light Outcoupling](https://arxiv.org/abs/2610.39079)\
 Simo Pajovic\*, Marius Jürgensen\*, **Sachin Vaidya**, Johnathon P. Gales, Joshua Chen, Steven E. Kooi, Sion Richards, Isabel H. B. Braddock, Karen Mamian, William Michaels, Shaul Katznelson, Chris D. Armstrong, Ido Kaminer, Marin Soljačić, Mikael C. Rechtsman, Charles Roques-Carmes\
 arXiv:2610.39079 (2026)
