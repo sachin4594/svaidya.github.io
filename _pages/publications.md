@@ -9,45 +9,41 @@ author_profile: true
 {% endif %}
 
 ## Preprints
-[13] [Enhanced light extraction in roughened plastic scintillators](https://arxiv.org/abs/2611.35151)\
+[12] [Enhanced light extraction in roughened plastic scintillators](https://arxiv.org/abs/2611.35151)\
 William Michaels\*, Amelie Chan\*, **Sachin Vaidya†**, Simo Pajovic, Joshua Chen, Charles Roques-Carmes, Steven E. Kooi, Marin Soljačić\
 arXiv:2611.35151 (2026)
 
-[12] [Volumetric Nanophotonics for Enhanced Scintillation and Remote Light Outcoupling](https://arxiv.org/abs/2610.39079)\
+[11] [Volumetric Nanophotonics for Enhanced Scintillation and Remote Light Outcoupling](https://arxiv.org/abs/2610.39079)\
 Simo Pajovic\*, Marius Jürgensen\*, **Sachin Vaidya**, Johnathon P. Gales, Joshua Chen, Steven E. Kooi, Sion Richards, Isabel H. B. Braddock, Karen Mamian, William Michaels, Shaul Katznelson, Chris D. Armstrong, Ido Kaminer, Marin Soljačić, Mikael C. Rechtsman, Charles Roques-Carmes\
 arXiv:2610.39079 (2026)
 
-[11] [Vision-Language Agents for Active Perception in Optics Laboratories](https://arxiv.org/abs/2609.32918)\
+[10] [Vision-Language Agents for Active Perception in Optics Laboratories](https://arxiv.org/abs/2609.32918)\
 Ryan Lopez\*, **Sachin Vaidya†\***, Seou Choi, Serena Landers, Marin Soljačić\
 arXiv:2609.32918 (2026)
 
-[10] [A Programmable Optics Cloud Laboratory](https://arxiv.org/abs/2609.16413)\
+[9] [A Programmable Optics Cloud Laboratory](https://arxiv.org/abs/2609.16413)\
 **Sachin Vaidya†\***, Caio Silva\*, Seou Choi\*, Joshua Chen, Marin Soljačić\
 arXiv:2609.16413 (2026)
 
-[9] [Nanophotonic control of spatial information in scintillation detectors](https://arxiv.org/abs/2608.25294)\
+[8] [Nanophotonic control of spatial information in scintillation detectors](https://arxiv.org/abs/2608.25294)\
 Joshua Chen, Simo Pajovic, Seou Choi, **Sachin Vaidya**, William Michaels, Louis Martin-Monier, Christina M. Spägele, Steven E. Kooi, Juejun Hu, Rajiv Gupta, Charles Roques-Carmes, Marin Soljačić\
 arXiv:2608.25294 (2026) 
 
-[8] [Three-dimensional confinement of light in photonic crystals without bandgaps](https://arxiv.org/abs/2607.23281)\
+[7] [Three-dimensional confinement of light in photonic crystals without bandgaps](https://arxiv.org/abs/2607.23281)\
 Manxi Shi\*, **Sachin Vaidya†\***, Ali Ghorashi, Steven G. Johnson, Marin Soljačić\
 arXiv:2607.23281 (2026)
 
-[7] [CLUSTER: Derivative-free optimization of smooth functions with parameter-change costs](https://arxiv.org/abs/2606.20498)\
+[6] [CLUSTER: Derivative-free optimization of smooth functions with parameter-change costs](https://arxiv.org/abs/2606.20498)\
 Serena Landers, Sahil Pontula, Shiekh Zia Uddin, **Sachin Vaidya**, Marin Soljačić, Steven G. Johnson\
 arXiv:2606.20498 (2026)
 
-[6] [End-to-End Optimization of Incoherent Imaging for Classification Under Detector-Limited Readout](https://arxiv.org/abs/2606.09792)\
+[5] [End-to-End Optimization of Incoherent Imaging for Classification Under Detector-Limited Readout](https://arxiv.org/abs/2606.09792)\
 Archer Wang, Joshua Chen, **Sachin Vaidya**, Marin Soljačić\
 arXiv:2606.09792 (2026)
 
-[5] [Non-Hermiticity-induced chirality imbalance of Weyl Landau levels](https://arxiv.org/abs/2606.00615)\
+[4] [Non-Hermiticity-induced chirality imbalance of Weyl Landau levels](https://arxiv.org/abs/2606.00615)\
 **Sachin Vaidya†\***, Alaa Bayazeed\*, André Grossi Fonseca, Adolfo G. Grushin, Marin Soljačić, Christina Jörg\
 arXiv:2606.00615 (2026)
-
-[4] [Supercollimating photonic crystal scintillators](https://arxiv.org/abs/2605.17006)\
-Seou Choi\*, **Sachin Vaidya†\***, Charles Roques-Carmes, Marin Soljačić\
-arXiv:2605.17006 (2026)
 
 [3] [Topological Pumping Through a Localized Bulk in a Photonic Hofstadter System](https://arxiv.org/abs/2603.22697)\
 Kyle Linn\*, Megan Goh\*, **Sachin Vaidya†**, Christina Jörg, Mikael C. Rechtsman\
@@ -66,6 +62,10 @@ arXiv:2503.11620 (2025)
 ## Journal Publications
 
 ### 2026
+[27] [Supercollimating photonic crystal scintillators](https://arxiv.org/abs/2605.17006)\
+Seou Choi\*, **Sachin Vaidya†\***, Charles Roques-Carmes, Marin Soljačić\
+Science Advances (2026) - _accepted_
+
 [28] [Transparency in a one-dimensional disordered stealthy-hyperuniform photonic medium](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adom.72047)\
 Kyle Linn, Jonas Karcher, **Sachin Vaidya**, Christina Jörg, Jaeuk Kim, Paul Steinhardt, Salvatore Torquato, and Mikael C. Rechtsman\
 Advanced Optical Materials (2026)
