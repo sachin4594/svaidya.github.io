@@ -62,7 +62,7 @@ arXiv:2503.11620 (2025)
 ## Journal Publications
 
 ### 2026
-[27] [Supercollimating photonic crystal scintillators](https://arxiv.org/abs/2605.17006)\
+[29] [Supercollimating photonic crystal scintillators](https://arxiv.org/abs/2605.17006)\
 Seou Choi\*, **Sachin Vaidya†\***, Charles Roques-Carmes, Marin Soljačić\
 Science Advances (2026) - _accepted_
 
