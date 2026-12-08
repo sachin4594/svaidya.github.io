@@ -50,7 +50,7 @@ Some key questions that inform my research:<br>
 <br>
 [1] <a href="https://arxiv.org/abs/2607.23281">Three-dimensional confinement of light in photonic crystals without bandgaps</a>, arXiv:2607.23281 (2026)
 <br>
-[2] <a href="https://arxiv.org/abs/2605.17006">Supercollimating photonic crystal scintillators</a>, arXiv:2605.17006 (2026) 
+[2] <a href="https://arxiv.org/abs/2605.17006">Supercollimating photonic crystal scintillators</a>, Science Advances (2026) 
 <br>
 [3] <a href="https://www.nature.com/articles/s41566-025-01712-2">Tunable Nanophotonic Devices and Cavities based on a Two-Dimensional Magnet</a>, Nature Photonics (2025)
 <br>
