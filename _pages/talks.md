@@ -101,6 +101,9 @@ DAMOP (June 2021) | Virtual Conference
 CLEO (May 2020) | Virtual Conference
 
 ## Grant Reviews
+New developments in metasurfaces and photonic crystals\
+Army Research Office (ARO) MURI Kickoff (December 2026) at ARO Research Triangle Park | Durham, North Carolina
+
 New developments in topological matter and photonics\
 Office of Naval Research (ONR) MURI Review (May 2025) at University of Maryland | College Park, Maryland
 
