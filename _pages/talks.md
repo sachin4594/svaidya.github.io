@@ -59,7 +59,7 @@ Host: Prof. Marin Soljačić at MIT (October 2022) | Cambridge, Massachusetts
 
 ## Contributed talks
 [Supercollimating Photonic Crystal Scintillators](https://www.mrs.org/meetings-events/annual-meetings/2026-mrs-fall-meeting/call-for-abstracts/view/2026-mrs-fall-meeting-exhibit/Symposium-EL07-Emerging-Materials-and-Fundamentals-for-Plasmonics--Nanophotonics-and-Metasurfaces)\
-MRS Fall Meeting (December 2026) | Boston, Massachusetts - _upcoming_
+MRS Fall Meeting (December 2026) | Boston, Massachusetts
 
 [AI-driven robotics for optics](https://summit.aps.org/smt/2026/events/MAR-J20/2)\
 APS Global Physics Summit (March 2026) | Denver, Colorado
