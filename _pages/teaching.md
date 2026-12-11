@@ -26,8 +26,8 @@ I actively mentor undergraduate students, guiding them through research projects
 - Caio Silva, MIT, UROP, Fall 2025-Summer 2026 ([Paper 1](https://arxiv.org/abs/2603.21496), [Paper 2](https://arxiv.org/abs/2609.16413))
 - Luka Protulipac, MIT, Visiting Student, Summer 2025
 - Yichen (Sophie) Li, MIT, UROP, Fall 2024-Fall 2025
-- Amelie A. Chan, MIT, UROP, Fall 2024-Fall 2026
-- Taohan Lin, MIT, UROP, Fall 2024-Fall 2025
+- Amelie A. Chan, MIT, UROP, Fall 2024-Fall 2026 ([Paper](https://arxiv.org/abs/2611.35151))
+- Taohan Lin, MIT, UROP, Fall 2024-Fall 2025 (Presented poster at MRS Fall Meeting 2026)
 - Eric Wang, MIT, UROP, Fall 2024-Summer 2025 ([Paper](https://arxiv.org/abs/2509.10438))
 - Luke Huang, MIT, UROP, Fall 2024-Spring 2025 ([Paper](https://arxiv.org/abs/2505.17985))
 - Oriol Mayne i Comas, MIT, Erasmus Intern, Fall 2024-Summer 2025 ([Paper](https://arxiv.org/abs/2512.01873))
